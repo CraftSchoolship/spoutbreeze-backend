@@ -22,6 +22,7 @@ from app.controllers.bbb_controller import router as bbb_router
 from app.controllers.broadcaster_controller import router as broadcaster_router
 from app.controllers.channels_controller import router as channels_router
 from app.controllers.contact_controller import router as contact_router
+from app.controllers.lead_controller import router as lead_router
 from app.controllers.event_controller import router as event_router
 from app.controllers.facebook_controller import router as facebook_router
 from app.controllers.facebook_stream_controller import router as facebook_stream_router
@@ -260,6 +261,7 @@ async def test_endpoint():
 app.include_router(internal_router)
 app.include_router(health_router)
 app.include_router(contact_router)
+app.include_router(lead_router)
 app.include_router(auth_router)
 app.include_router(twitch_router, prefix="/api")
 app.include_router(youtube_router, prefix="/api")

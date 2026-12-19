@@ -68,6 +68,8 @@ class Settings(BaseSettings):
     # email per call — tight per-IP cap so it can't be looped to flood the
     # team inbox or burn the SMTP send budget (N14).
     rate_limit_contact: str = "3/minute"
+    # Public savings-calculator lead capture: one DB insert per call.
+    rate_limit_leads: str = "5/minute"
 
     # Environment settings
     env: str = "development"
