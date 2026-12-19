@@ -3,6 +3,7 @@ from app.models.bbb_models import BbbMeeting
 from app.models.channel.channels_model import Channel
 from app.models.connection_model import Connection
 from app.models.event.event_models import Event
+from app.models.lead_models import SavingsReportLead
 from app.models.organization_models import (
     Organization,
     OrganizationEmailDomain,
@@ -25,4 +26,5 @@ __all__ = [
     "OrganizationEmailDomain",
     "OrganizationInvite",
     "StreamSession",
+    "SavingsReportLead",
 ]
