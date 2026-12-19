@@ -22,12 +22,12 @@ from app.controllers.bbb_controller import router as bbb_router
 from app.controllers.broadcaster_controller import router as broadcaster_router
 from app.controllers.channels_controller import router as channels_router
 from app.controllers.contact_controller import router as contact_router
-from app.controllers.lead_controller import router as lead_router
 from app.controllers.event_controller import router as event_router
 from app.controllers.facebook_controller import router as facebook_router
 from app.controllers.facebook_stream_controller import router as facebook_stream_router
 from app.controllers.health_controller import router as health_router
 from app.controllers.internal_controller import router as internal_router
+from app.controllers.lead_controller import router as lead_router
 from app.controllers.notification_controller import router as notification_router
 from app.controllers.org_admin_controller import router as org_admin_router
 from app.controllers.payment_controller import router as payment_router
